@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--Information to Collect
+    student name-text input (require)
+    student id -number input
+    email-email input
+    classes-select dropdown
+    year in school-radio buttons(Freshman, Sophomore, Junior, Senior)
+    -->
+    <head>
+        <title>College Study Group</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Join our Campus Study Group!</h1>
+        <img src="https://m.media-amazon.com/images/I/715OBooNpYL.jpg" alt="Study group logo" id="logo">
+         <p>
+            Welcome to the study group! We're happy that you are here
+        </p>
+        <p>
+            Drinks and snacks will be provided, more than welcome to bring you're own as well!
+        </p>
+        
+        <h2>Study group info here</h2>
+        <ul>
+            <li>Must be a current student!</li>
+            <li>Student ID needed</li>
+            <li>Meet up five days a week!</li>
+            <li>Morning sessions 6:30 am-8am</li>
+            <li>Evening sessions 4:00pm-6:30pm</li>
+        </ul>
+        <p>For more information <a href="https://www.greenriver.edu/students/academics/tutoring-resources/index.html">click</a> here </p>
+       
+        <h2>How to Sign Up</h2>
+        <div class="form-container">
+        <form method="post" action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec">
+             <div>
+            <label for="studentName">Name</label>
+            <input id="studentName" name="studentName" type="text" required placeholder="Enter your name">
+         </div>
+
+         <div>
+           <label for="studentID">StudentID</label>
+           <input id="studentID" name="studentID" type="number" placeholder="Enter your Student ID">
+         </div>
+
+         <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email">
+         </div>
+
+         <div>
+            <label for="class">Classes</label>
+            <select id="class" name="class">
+              <option>Math</option>
+              <option>Reading</option>
+              <option>Science</option>
+              <option>Coding</option>
+            </select>
+         </div>
+          
+         <div>
+            <p> Select your current year</p>
+            <label>
+                <input type="radio" name="year" value="Freshman"> Freshman
+            </label>
+            <label>
+                <input type="radio" name="year" value="Sophomore"> Sophomore
+            </label>
+            <label>
+                <input type="radio" name="year" value="Junior"> Junior
+            </label>
+            <label>
+                <input type="radio" name="year" value="Senior"> Senior
+            </label>
+        </div>
+
+        <br>
+        <button type="submit">Sign Up</button>
+
+        </form>
+        </div>
+       
+
+
+    </body>
